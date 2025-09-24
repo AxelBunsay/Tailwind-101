@@ -1,4 +1,4 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="en"> 
 <head>
   <meta charset="UTF-8">
@@ -6,33 +6,41 @@
   <title>Profile Card</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="flex items-center justify-center min-h-screen bg-gray-100 font-['Times_New_Roman',serif]">
+<body class="flex items-center justify-center min-h-screen bg-gradient-to-r from-blue-100 to-blue-200 font-['Times_New_Roman',serif]">
   
-  <div class="w-[95%] sm:w-[90%] md:w-[70%] lg:w-[50%] xl:w-[40%] bg-white rounded-lg shadow-md overflow-hidden">
+  <div class="w-[95%] sm:w-[90%] md:w-[70%] lg:w-[50%] xl:w-[40%] 2xl:w-[30%] bg-white rounded-lg shadow-lg overflow-hidden">
     
-    <div class="bg-sky-400 text-white text-center p-6 sm:p-8">
-      <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-wide uppercase">
+    <!-- Header -->
+    <div class="bg-gradient-to-r from-sky-500 to-indigo-500 text-white text-center p-6 sm:p-8 relative">
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold uppercase tracking-wide">
         Axel Stephan Bunsay
       </h1>
-      <h2 class="mt-2 text-base sm:text-lg md:text-xl italic font-normal tracking-tight">
-        Technical Support Specialist | Batangas, Philippines
+      <h2 class="mt-1 text-sm sm:text-lg md:text-xl italic font-normal">
+        Student | Lives in Balayan, Batangas
       </h2>
+
+      <!-- Profile Image (fixed placement) -->
+      <div class="absolute inset-x-0 -bottom-25 flex justify-center">
+        <img src="prof1.jpg" alt="Profile Picture" 
+          class="w-28 h-28 sm:w-34 sm:h-34 rounded-full border-6 border-cyan shadow-lg object-cover object-top">
+      </div>
     </div>
-    
-    <div class="p-6 sm:p-8 text-gray-800">
-      <p class="text-sm sm:text-base leading-relaxed text-justify mb-4 indent-6 sm:indent-8">
+
+    <!-- Content -->
+    <div class="pt-20 px-6 sm:px-8 md:px-10 pb-8 text-gray-800 text-center">
+      <p class="text-sm sm:text-base md:text-lg leading-relaxed mb-6 text-justify indent-6 sm:indent-8">
         My hobby is learning and trying new kinds of troubleshooting and fixing computer problems mostly in hardware. 
-        I also like to play games, watch movies with my girlfriend and watch videos about techs. 
+        I also like to play games, watch movies and videos about new releases of tech in the market in order for me to tackle, experiment and research about those tech things.
       </p>
       
-      <h3 class="text-base sm:text-lg font-semibold text-sky-500 mb-2 underline decoration-dashed decoration-sky-500 underline-offset-4">
+      <h3 class="text-base sm:text-lg md:text-xl font-semibold text-sky-600 mb-3 underline decoration-dash underline-offset-4">
         Key Skills:
       </h3>
       
-      <ul class="list-outside pl-4 sm:pl-5 space-y-1 list-image-[url(/check-icon.png)]">
-        <li class="tracking-normal">Hardware and software troubleshooting</li>
-        <li class="tracking-normal">Assembling and cleaning computer parts</li>
-        <li class="tracking-normal">Managing a small motorcycle parts and accessories business</li>
+      <ul class="list-disc list-outside pl-6 sm:pl-8 space-y-2 text-left mx-auto max-w-md">
+        <li>Hardware and software troubleshooting</li>
+        <li>Assembling and cleaning computer parts</li>
+        <li>Managing a small motorcycle parts and accessories business</li>
       </ul>
     </div>
     
